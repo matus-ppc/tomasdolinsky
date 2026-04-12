@@ -24,14 +24,14 @@ export default function RealizationsPage() {
             Transformácie, ktoré vyrážajú dych
           </h1>
           <p className="text-hunter/80 max-w-2xl mx-auto text-lg pt-2">
-            Pozrite sa, ako dokážeme premeniť zanedbané priestory na dokonalú oázu pokoja.
+            Pozrite sa, ako dokážem premeniť zanedbané priestory na dokonalú oázu pokoja.
           </p>
         </div>
 
         <div className="rounded-2xl overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.1)] border-4 border-white max-w-5xl mx-auto">
           <ReactCompareSlider
-            itemOne={<ReactCompareSliderImage src="/service_design.png" alt="Pred realizáciou" />}
-            itemTwo={<ReactCompareSliderImage src="/service_realization.png" alt="Po realizácii" />}
+            itemOne={<ReactCompareSliderImage src="/garden_before.png" alt="Pred realizáciou" />}
+            itemTwo={<ReactCompareSliderImage src="/garden_after.png" alt="Po realizácii" />}
             className="h-[400px] md:h-[600px] w-full"
           />
         </div>

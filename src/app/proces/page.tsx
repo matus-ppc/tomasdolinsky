@@ -53,10 +53,10 @@ export default function ProcessPage() {
               const isEven = index % 2 === 0;
 
               return (
-                <div key={step.number} className={`flex flex-col md:flex-row items-center justify-between gap-8 md:gap-16 ${isEven ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
+                <div key={step.number} className={`flex flex-col md:flex-row items-center justify-between gap-8 md:gap-0 relative ${isEven ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
                   
                   {/* Content Box */}
-                  <div className={`md:w-1/2 flex flex-col ${isEven ? 'md:items-end md:text-right' : 'md:items-start md:text-left'} bg-white md:bg-transparent p-6 rounded-2xl md:p-0 shadow-sm md:shadow-none border border-sage/10 md:border-none`}>
+                  <div className={`w-full md:w-1/2 flex flex-col ${isEven ? 'md:items-end md:text-right md:pr-16 lg:pr-20' : 'md:items-start md:text-left md:pl-16 lg:pl-20'} bg-white md:bg-transparent p-6 rounded-2xl md:p-0 shadow-sm md:shadow-none border border-sage/10 md:border-none`}>
                     <p className="text-terracotta font-serif font-bold text-5xl mb-2 opacity-30">{step.number}</p>
                     <h2 className="text-2xl font-serif font-bold text-hunter mb-3">{step.title}</h2>
                     <p className="text-hunter/70 leading-relaxed max-w-sm">
